@@ -1,0 +1,12 @@
+[package]
+name = "k_coin"
+edition = "2024.beta"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/devnet" }
+
+[addresses]
+k_coin = "0x0"
+
+[environments]
+devnet = "a63d14dc"
